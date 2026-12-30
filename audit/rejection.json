@@ -1,0 +1,28 @@
+{
+  "original": [
+    "truncated",
+    "appended",
+    "negative price scale",
+    "zero price scale",
+    "fractional price",
+    "false split",
+    "out of range split",
+    "negative mass",
+    "fractional mass",
+    "off-poset move",
+    "unavailable target"
+  ],
+  "independent": [
+    "truncated",
+    "appended",
+    "negative price scale",
+    "zero price scale",
+    "fractional price",
+    "false split",
+    "out of range split",
+    "negative mass",
+    "fractional mass",
+    "off-poset move",
+    "unavailable target"
+  ]
+}
