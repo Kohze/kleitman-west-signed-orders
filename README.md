@@ -3,11 +3,15 @@
 **Robin Gounder** (Vaionex Corporation) and **Samuel Schmidt** (Vaionex Corporation and Cornell University)  
 Research preprint · 30 December 2026 · [v1.0.0](https://github.com/Kohze/kleitman-west-signed-orders/releases/tag/v1.0.0) · [Correspondence](mailto:robin@vaionex.com)
 
-[PDF](https://github.com/Kohze/kleitman-west-signed-orders/releases/download/v1.0.0/When-Every-Signed-Lexicographic-Order-Loses-on-the-Middle-Slice.pdf) · [LaTeX](https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/When-Every-Signed-Lexicographic-Order-Loses-on-the-Middle-Slice.tex) · [BibTeX](https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/When-Every-Signed-Lexicographic-Order-Loses-on-the-Middle-Slice.bib) · [Download all files](https://github.com/Kohze/kleitman-west-signed-orders/releases/download/v1.0.0/When-Every-Signed-Lexicographic-Order-Loses-on-the-Middle-Slice-source.zip)
+[PDF](https://github.com/Kohze/kleitman-west-signed-orders/releases/download/v1.0.0/When-Every-Signed-Lexicographic-Order-Loses-on-the-Middle-Slice.pdf) · [LaTeX](https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/When-Every-Signed-Lexicographic-Order-Loses-on-the-Middle-Slice.tex) · [BibTeX](https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/When-Every-Signed-Lexicographic-Order-Loses-on-the-Middle-Slice.bib) · [Download source files](https://github.com/Kohze/kleitman-west-signed-orders/releases/download/v1.0.0/When-Every-Signed-Lexicographic-Order-Loses-on-the-Middle-Slice-source.zip)
 
 For large b we determine the maximum number of induced edges in J(2b,b) within b²/500 vertices of the full face with two prescribed ones. We identify the interval in which every signed order loses and describe its maximizers. An integer search classifies all failures up to dimension thirteen. The smallest example has 227 vertices in J(12,4), with 2,712 edges against 2,711 for the best signed order.
 
 The unrestricted quadratic window uses earlier nesting and quadratic-range results. The explicit strict comparison for b at least eight and the finite searches are independent of these two preprints.
+
+## Complete integer replay
+
+The optional [certificate supplement](https://github.com/Kohze/kleitman-west-signed-orders/releases/download/v1.0.0/Through-13-Certificates.zip) (122 MB) covers all 4,400 representative sizes through dimension thirteen. The standalone verifier reconstructs 8,857 table entries using complementation, replays the upper bounds with 29,900,901 integer transfers and verifies the four equality searches. Extract it separately. From the extracted directory run `python -I -S -B checks/verify_dimension13.py`. This needs only Python 3.11 and can take many minutes. The SHA-256 digest is `09aa5ad7a8c7c3ead01a6e64f5f341a1a8cc2cc6494c0d08c652927edb11db1b`.
 
 ## Formal checks
 
