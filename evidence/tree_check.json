@@ -1,0 +1,46 @@
+[
+  {
+    "n": 12,
+    "r": 4,
+    "m": 227,
+    "signed": 2711,
+    "maximum": 2712,
+    "connected": 36,
+    "nodes": 320,
+    "cuts": 82,
+    "transfers": 3771
+  },
+  {
+    "n": 13,
+    "r": 4,
+    "m": 349,
+    "signed": 4861,
+    "maximum": 4863,
+    "connected": 40,
+    "nodes": 420,
+    "cuts": 111,
+    "transfers": 6244
+  },
+  {
+    "n": 13,
+    "r": 5,
+    "m": 227,
+    "signed": 2711,
+    "maximum": 2712,
+    "connected": 48,
+    "nodes": 639,
+    "cuts": 213,
+    "transfers": 19305
+  },
+  {
+    "n": 13,
+    "r": 5,
+    "m": 268,
+    "signed": 3367,
+    "maximum": 3368,
+    "connected": 48,
+    "nodes": 439,
+    "cuts": 146,
+    "transfers": 12264
+  }
+]

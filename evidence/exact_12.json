@@ -1,0 +1,15 @@
+{
+  "r": 1,
+  "b": 2,
+  "rows": [
+    {
+      "m": 1,
+      "edges": 0,
+      "mask": "0x1",
+      "nodes": 2
+    }
+  ],
+  "nodes": 2,
+  "certificates": 0,
+  "transfers": 0
+}

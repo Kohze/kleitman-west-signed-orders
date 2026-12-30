@@ -1,0 +1,45 @@
+{
+  "r": 1,
+  "b": 11,
+  "rows": [
+    {
+      "m": 1,
+      "edges": 0,
+      "mask": "0x1",
+      "nodes": 2
+    },
+    {
+      "m": 2,
+      "edges": 1,
+      "mask": "0x3",
+      "nodes": 2
+    },
+    {
+      "m": 3,
+      "edges": 3,
+      "mask": "0x7",
+      "nodes": 2
+    },
+    {
+      "m": 4,
+      "edges": 6,
+      "mask": "0xf",
+      "nodes": 2
+    },
+    {
+      "m": 5,
+      "edges": 10,
+      "mask": "0x1f",
+      "nodes": 2
+    },
+    {
+      "m": 6,
+      "edges": 15,
+      "mask": "0x3f",
+      "nodes": 2
+    }
+  ],
+  "nodes": 12,
+  "certificates": 0,
+  "transfers": 0
+}

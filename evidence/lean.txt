@@ -1,0 +1,31 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+38e20b479a828e726a17310a9a2dd42338ce37d68bfe3875b55699b85c1aad86  SignedSlice.lean
+'SignedSlice.rowCount' depends on axioms: [propext, Quot.sound]
+'SignedSlice.rowStep' depends on axioms: [propext, Quot.sound]
+'SignedSlice.rowDifference' depends on axioms: [propext, Quot.sound]
+'SignedSlice.localMove' depends on axioms: [propext, Quot.sound]
+'SignedSlice.capBelow' depends on axioms: [propext, Quot.sound]
+'SignedSlice.capAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedSlice.endRows' depends on axioms: [propext, Quot.sound]
+'SignedSlice.endTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedSlice.small' depends on axioms: [propext, Quot.sound]
+'SignedSlice.oneRow' depends on axioms: [propext, Quot.sound]
+'SignedSlice.twoShort' depends on axioms: [propext, Quot.sound]
+'SignedSlice.lastRow' depends on axioms: [propext, Quot.sound]
+'SignedSlice.splitLong' depends on axioms: [propext, Quot.sound]
+'SignedSlice.splitShort' depends on axioms: [propext, Quot.sound]
+'SignedSlice.onePenalty' depends on axioms: [propext, Quot.sound]
+'SignedSlice.atTwo' depends on axioms: [propext, Quot.sound]
+'SignedSlice.twoPenalty' depends on axioms: [propext, Quot.sound]
+'SignedSlice.doubleShort' depends on axioms: [propext, Quot.sound]
+'SignedSlice.doubleLong' depends on axioms: [propext, Quot.sound]
+'SignedSlice.matchedException' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedSlice.doubleLast' depends on axioms: [propext, Quot.sound]
+'SignedSlice.crossover' depends on axioms: [propext, Quot.sound]
+'SignedSlice.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedSlice.signedExample' does not depend on any axioms
+'SignedSlice.pairExample' does not depend on any axioms
+
+replaying CubeReview.SignedSlice
+Exit status 0

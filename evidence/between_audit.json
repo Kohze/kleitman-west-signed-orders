@@ -1,0 +1,9 @@
+{
+  "left_tents": 528896,
+  "trim": {
+    "trials": 576,
+    "stages": 872,
+    "permutation_terms": 348864
+  },
+  "independent_maxima": 1213
+}

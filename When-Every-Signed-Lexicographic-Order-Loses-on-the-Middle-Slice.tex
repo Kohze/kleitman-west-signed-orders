@@ -1,0 +1,666 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,mathtools,newtxtext,newtxmath,microtype}
+\usepackage{xcolor,booktabs,fancyhdr,graphicx}
+\definecolor{ink}{HTML}{12344D}
+\definecolor{sea}{HTML}{076660}
+\usepackage[colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdfauthor={Robin Gounder and Samuel Schmidt},
+ pdftitle={When every signed lexicographic order loses on the middle slice}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Signed lexicographic orders}
+\fancyhead[R]{\small\color{sea}Kleitman--West problem}
+\fancyfoot[L]{\footnotesize\color{ink}Research preprint v1.0.0\quad 30 December 2026}
+\fancyfoot[R]{\color{ink}\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathcal F}
+\newcommand{\C}{\mathcal C}
+\newcommand{\B}[1]{\binom{#1}{2}}
+\newcommand{\e}{\mathrm e}
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{2pt plus 1pt}
+\raggedbottom
+\title{\vspace{-30pt}\bfseries\color{ink}When every signed lexicographic order\\loses on the middle slice}
+\author{Robin Gounder\textsuperscript{1} and Samuel Schmidt\textsuperscript{1,2}\\[4pt]
+{\small\textsuperscript{1}Vaionex Corporation}\\[2pt]
+{\small\textsuperscript{2}Cornell University}\\[2pt]
+{\small\textit{Correspondence}\quad\href{mailto:robin@vaionex.com}{robin@vaionex.com}}}
+\date{\small 30 December 2026\vspace{-5pt}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $N=\binom{2b-2}{b}$ and take $N+s$ vertices of the Johnson graph
+$J(2b,b)$. Using two earlier preprints, for all sufficiently large
+$b$ we determine the maximum number of induced edges throughout
+$|s|\le b^2/500$. Starting at $s=2b+1$, the best signed lexicographic
+segment loses exactly $b-7-4(s-2b-1)$ edges while this is positive.
+It is optimal everywhere else in the stated range.
+In this interval no optimal family even has a constant coordinate.
+We describe all optimal families there. A direct argument proves
+strict failure of signed orders throughout this interval already
+for $b\ge8$. A separate search classifies all failures and their
+maximizers through dimension thirteen. The first is at rank four
+and size $227$ in dimension twelve.
+\end{abstract}
+
+\section{An interval with no constant coordinate}
+Write $J(n,r)$ for the graph on the $r$-subsets of $[n]$, adjacent
+when they differ by one exchange. Write $e(\F)$ for the number of
+edges induced by $\F$ and $M(n,r,m)$ for its maximum at size $m$.
+A signed lexicographic order chooses a permutation of the coordinates
+and, at each coordinate, whether zero or one comes first. The same
+choices are used for all comparisons. Let $S(n,r,m)$ denote the best
+edge count of an initial segment over all these choices.
+
+Kleitman's proposed recursion favors the side containing a specified
+element at the smaller rank. Ahlswede and Cai \cite{AC} gave a
+counterexample for triples. The optimization here allows either side
+at every step. A partial branch can change the preferred bit at the
+next step. Since there is only one partial branch at each depth,
+allowing those choices to depend on the target size is equivalent
+to optimizing over signed orders. Our main comparison is with the
+larger class of \emph{all} families having a constant coordinate.
+
+Put $L_b(s)$ equal to the number of adjacent pairs among the first
+$s$ edges of the complete graph on $b+1$ vertices in ordinary
+lexicographic order. With $C(u)=u(u-1)/2$, its first three rows give
+\begin{equation}\label{rows}
+ L_b(s)=
+ \begin{cases}
+ C(s),&0\le s\le b,\\
+ C(b)+C(k)+2k,&s=b+k,\quad 0\le k\le b-1,\\
+ b^2-1+C(k)+4k,&s=2b-1+k,\quad 0\le k\le b-2 .
+ \end{cases}
+\end{equation}
+These expressions agree at the junctions. Each new pair in row
+$i$ has two neighbors in each earlier full row.
+
+\begin{theorem}\label{answer}
+For all sufficiently large $b$, let $N=\binom{2b-2}{b}$,
+$0\le s\le b^2/500$, $m=N+s$, and put $e_0=Nb(b-2)/2$. Then
+\begin{align*}
+ S(2b,b,m)&=e_0+(b-1)s+L_b(s),\\
+ M(2b,b,m)&=S(2b,b,m)+
+ \begin{cases}
+ 0,&0\le s\le2b,\\
+ \max(0,b-7-4q),&s=2b+1+q,\quad q\ge0 .
+ \end{cases}
+\end{align*}
+The signed value at $N+s$ is also the maximum over families with
+a constant coordinate. For deletions the formula is
+\[
+ S(2b,b,N-s)=M(2b,b,N-s)=e_0-b(b-2)s+L_{b+1}(s).
+\]
+In the strict interval $0\le4q<b-7$ every maximizer
+has the following form, up to relabeling and complementing words.
+
+Choose two distinguished positions $u,v$ and a disjoint $(b-2)$-set
+$U$. Start with all $b$-sets avoiding both distinguished positions
+and all $b$-sets containing $U$, taking their union. Adjoin a clique
+of $q$ more words of the form
+\[
+ (U\setminus\{i\})\cup\{u,x,y\},
+ \qquad i\in U,\quad x,y\notin U\cup\{u,v\},\quad x\ne y.
+\]
+There is one further option at $q=2$. Take one word of the displayed
+form together with its image under the exchange of $u$ and $v$.
+Every listed choice is optimal. In particular at $q=0$ there is one
+maximizer up to the stated symmetries.
+\end{theorem}
+
+For $q\ge2$ the one-sided clique condition has a simple description. Either
+the removed letter is common and the pairs intersect pairwise, or
+the adjoined pair is common and the removed letters are distinct.
+Indeed different removed letters require identical pairs for
+adjacency. There are enough pairs through a fixed point to realize
+every $q$ in the theorem.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{evidence/two_layers.pdf}
+\caption{At $q=0$ the extra family consists of two matched cliques
+and one common neighbor. On the right, if $q/b\to x$, the gain
+divided by $b$ tends to $\max(0,1-4x)$. The exact finite comparison
+includes the constant $-7$.}
+\end{figure}
+
+\paragraph{Inputs and range.}
+The proof uses two earlier results. First, the nesting theorem in
+\cite{stab}, Section 6, gives the following consequence for a face
+fixing one or two ones on a slice where the larger count is $b$ and
+the smaller is $b$ or $b-1$. At sizes exceeding the face size by
+$O(b^2)$ every maximizing family contains a face with the same unordered
+free counts, for all sufficiently large $b$. We use only free
+counts $\{b,b-2\}$. For deletions of the same order the maximizer
+is contained in such a face. Second, \cite[Theorem 1]{quad} gives
+$M(n,r,s)=L_{n-r+1}(s)$ for $2\le r\le n/2$ and
+$s\le(n-r+1)^2/500$. This covers all residual problems below once
+$b$ is large. The first input uses the sharp binomial bound,
+including its finite interval calculation. The results here do
+not require the new limiting profile between consecutive stars.
+The finite calculations later in this paper are independent of
+both inputs.
+
+\section{Reduction and the first three rows}
+For $N-s$ the nesting input places an optimizer in a copy of
+$J(2b-2,b-2)$. Removing $s$ words from this face costs
+$b(b-2)s$ minus the edges among the removed words. The quadratic
+input gives $L_{b+1}(s)$ for the latter maximum. Fill the face with
+two initial one preferences and reverse an optimal ordinary order
+inside it so the deleted segment comes last. This realizes the
+answer by a signed order.
+
+A family with a constant coordinate can be placed, after complementing
+words if necessary, in the slice with one prescribed one. Removing it
+leaves $J(2b-1,b-1)$. The nesting input there forces any maximizer
+in that slice to contain a full star with one further prescribed one.
+Each exterior word in that slice has $b-1$ neighbors in this star.
+The $s$ extra words lie in a copy of $J(2b-2,b-1)$. Hence the best
+value with a constant coordinate is exactly $e_0+(b-1)s+L_b(s)$.
+Ordinary lexicographic order attains it by filling the first two
+one prescriptions and taking the first $s$ words of the next branch.
+Conversely $m<\binom{2b}{b}/2$ for large $b$, so every signed
+lexicographic segment fixes its first bit.
+
+For unrestricted maximizers, the nesting input on the middle slice
+allows us to assume that the family contains the face $\C$ avoiding
+$u,v$. Separate the extra words into the two classes meeting
+$\{u,v\}$ in a singleton and the class containing both. Write their
+sizes as $x\ge y$ and $z$, with $x+y+z=s$. Let $E$ denote the extra
+words. Each singleton word has $b-1$ neighbors in $\C$, and the
+double words have none. We seek the maximum of
+\begin{equation}\label{target}
+ e(E)-(b-1)z
+\end{equation}
+after subtracting $e_0+(b-1)s$. Each singleton class induces a
+subgraph of $J(2b-2,b-1)$ and the edges joining them form a
+matching, since adjacency across classes requires identical
+remaining letters.
+
+\subsection{No double word}
+Until the next section take $s\le3b-3$. If $z=0$, the objective
+is at most $L_b(x)+L_b(y)+y$. We check
+that this never exceeds $L_b(s)$.
+\begin{itemize}
+\item For $s\le b$ the difference is $y(x-1)$. For $s=b+k$
+with $0\le k\le b-1$, if $x=b+t$ the difference is $y(t+1)$.
+If $x=b-a<b$, it is $a(b-y-1)+k\ge0$.
+\item Let $s=2b+k$, $0\le k\le b-3$. If $x\ge2b-1$ the
+difference is $y(k+4-y)\ge0$. Otherwise, if $y\ge b$, write
+$x=b+u'$, $y=b+v'$ with $u'+v'=k$. The difference is
+$3+3k+v'(u'-1)\ge0$. If $y=b-a<b$, it is
+$3+3k+a(b-1-k-a)\ge0$, using $x=b+k+a\le2b-1$.
+\end{itemize}
+All differences follow by substituting \eqref{rows}. A segment in
+one singleton class attains $L_b(s)$.
+
+\subsection{Paying for double words}
+Always $e(E)\le L_{b+1}(s)$ by the quadratic-range input on the
+original slice. For $s\le2b$ the difference $L_{b+1}(s)-L_b(s)$
+is zero through $b$, equals $b-k-1$ at $s=b+k$, $1\le k\le b-1$,
+and equals $b-4$ at $2b$. Thus even one double word loses.
+For $s=2b+1+q$, $0\le q\le b-4$, direct subtraction gives
+\[
+ L_{b+1}(s)-2(b-1)=L_b(s)-6-2q.
+\]
+This excludes two or more double words.
+
+It remains to consider $z=1$ at $s=2b+1+q$. Write the double word
+as $U\cup\{u,v\}$. It has $b$ possible neighbors in each singleton
+class, obtained by attaching one point to $U$ after deleting $u$
+or $v$. The objective is at most
+\begin{equation}\label{single}
+ L_b(x)+L_b(y)+y+\min(x,b)+\min(y,b)-(b-1).
+\end{equation}
+Let $V=b^2+b+1+C(q)+2q$. For $x\le2b-1$, $y=b-t\le b$,
+the upper bound \eqref{single} equals $V-t(b-q-t)$, with
+$b-q-t\ge1$. For $y=b+v'>b$, $x=b+u'$ and $u'+v'=q$,
+it equals $V-v'(u'-1)$. For $x\ge2b-1$ it equals
+$L_b(s)-(q+4)-y(q+3-y)$, since $y\le q+1$. Finally
+\[
+ V-L_b(s)=b-7-4q .
+\]
+This gives the proposed upper bound.
+
+\subsection{Attainment and equality}
+Take all $b$ neighbors of the double word on each side. Each class
+forms a clique and the two classes are perfectly matched. With the
+double word the resulting extra family has $b^2+2b$ edges. It is
+precisely the part of the full star on $U$ outside $\C$.
+The $q$ additional words specified in Theorem~\ref{answer} on one
+side contribute $C(q)+2q$ edges. Indeed each sees two members of
+the original clique and has no neighbor on the opposite side or
+at the double word. At $q=2$ a matched pair contributes the same
+five edges. Subtracting $b-1$ gives $V$.
+
+If $V>L_b(s)$, equality requires $z=1$. The last case in
+\eqref{single} cannot attain $V$. In the first case $t=0$, so
+the classes have sizes $b+q$ and $b$. Both must contain all $b$
+neighbors of the double word. A further word on the larger side
+has at most two neighbors in that side's original clique, with
+equality precisely when it drops one letter of $U$ and adds two
+outside letters. It cannot meet the other side by a matching edge.
+Thus all further words must be as stated and form a clique. In
+the case $y>b$ equality requires $u'=v'=1$, hence $q=2$.
+There must again be all the original neighbors on both sides.
+The remaining two words must each see two of them and must be
+matched to each other. This gives exactly the additional option.
+This proves the claims through $s=3b-3$.
+
+\paragraph{Symmetry.}
+Taking the complement of a family of vertices in the whole graph
+preserves the gap to the best signed segment at the complementary
+size, since reversing all bit preferences reverses the order.
+Complementing every word instead preserves
+the family size and exchanges ranks.
+
+\section{Why no later row gives a second interval}
+We prove that for $3b-3\le s\le b^2/500$ every maximizer uses
+just one singleton class outside the face. Its extra words can be
+any maximizing family of size $s$ in $J(2b-2,b-1)$.
+
+Put $H_i=ib-C(i)$, $P_i=L_b(H_i)$ and $K=\lfloor b/25\rfloor$.
+Thus $H_K>b^2/500$ for large $b$. Counting in the rows gives
+\begin{align}
+ L_b(H_i+t)&=P_i+C(t)+2it,\qquad 0\le t\le b-i,\label{cell}\\
+ H_i+H_j&=H_{i+j}+ij,\nonumber\\
+ P_{i+j}-P_i-P_j&=ij\big(b+2-3(i+j)/2\big).\label{add}
+\end{align}
+For the last identity sum $P_{i+1}-P_i=C(b-i)+2i(b-i)$.
+
+We may assume $z\le b/10$. Indeed, adding a last vertex to the
+ordered complete graph changes its first $s$ pairs by inserting
+at most $K$ new pairs and dropping as many old ones. Each inserted
+pair sees at most $2b$ others. Hence $L_{b+1}(s)-L_b(s)\le2bK$,
+and \eqref{target} with the quadratic bound on $e(E)$ already
+loses for larger $z$.
+
+In either singleton class a double word sees at most $b$ words.
+The neighborhoods of two distinct double words in this class
+intersect in at most one word, since a common $(b-1)$-set must
+contain both distinct $(b-2)$-sets. Thus a class of size $x$
+contributes at most $\min(bz,x+C(z))$ edges to the double words.
+Indeed every incidence beyond the first at a vertex is paid for
+by a distinct pair of double words. Counting at most $C(z)$ edges
+among those words bounds \eqref{target} by
+\begin{align*}
+ Q(x,y,z)={}&L_b(x)+L_b(y)+\min(x,y)\\
+ &+\min(x,H_z)+\min(y,H_z)+3C(z)-(b-1)z .
+\end{align*}
+
+\begin{lemma}\label{later}
+For all sufficiently large $b$, nonnegative integers $x,y,z$ with
+$z\le b/10$ and $H_3\le s=x+y+z\le H_K$ satisfy
+$Q(x,y,z)\le L_b(s)$. Equality requires $z=\min(x,y)=0$.
+\end{lemma}
+\begin{proof}
+Fix $z$. We reduce the maximum of $Q-L_b(s)$ to two kinds of
+endpoints. First hold $s$ fixed. Within different row intervals
+$[H_i,H_{i+1}]$ for $x,y$, the expression is strictly convex along
+$x+y=s-z$ by \eqref{cell}, since $H_z$ is a row endpoint or
+outside the range. If both lie in the same interval and $x\ge y$,
+moving one unit from $y$ to $x$ while staying there gains $x-y$.
+Thus we can reach a row endpoint in at least one variable.
+Now fix that variable and let the other vary. Between successive
+row endpoints for the varying variable and for $s$, the quadratic
+terms cancel. All minima are affine there as well. Hence we need
+check only the following two cases, allowing exchange of $x,y$.
+
+For $x\le H_i$ and $y\le H_j$ in the cases below, write $k=i+j$.
+We have
+\begin{equation}\label{simple}
+ Q-L_b(x)-L_b(y)\le 2b\min(i,j)+kz .
+\end{equation}
+Indeed take $i\ge j$ by symmetry. Bound $\min(x,y)$ and
+$\min(y,H_z)$ by $jb$ each. The rest is at most
+$H_{\min(i,z)}+3C(z)-(b-1)z$. This is $z^2$ for $z\le i$ and
+decreases from $i^2$ for $i\le z\le b/10$, so it is at most $iz$.
+
+\paragraph{Both variables at row endpoints.}
+Take $x=H_i$, $y=H_j$. Then $k\ge3$, since otherwise
+$s\le2b+b/10<H_3$. Also $k\le K$ by \eqref{add} and monotonicity
+of $H$ through $2K$. All increments after $H_k$ are at least $2k$.
+Hence
+\[
+ L_b(s)-P_i-P_j\ge ij(b+2+k/2)+2kz .
+\]
+This strictly exceeds \eqref{simple} unless $ij=z=0$, since
+$\max(i,j)\ge2$.
+
+\paragraph{One variable and the total at row endpoints.}
+Take $x=H_i$, $s=H_k$ and $j=k-i$. Then $y=H_j-ij-z$.
+The last $ij+z$ increments ending at $H_j$ have average at
+least $(b-1)/2$ when nonempty. They consist of whole rows and
+possibly a suffix of a row, and each row has increasing increments
+with average $(b-1+3i')/2$ in row $i'+1$. Thus
+\[
+ L_b(s)-P_i-L_b(y)\ge
+ ij(b+2-3k/2)+(ij+z)(b-1)/2 .
+\]
+As $3\le k\le b/25$, this again strictly exceeds \eqref{simple}
+unless $ij=z=0$.
+
+These strict bounds also settle equality before moving to the
+endpoints. In the affine step with $z=0$, fixing a positive endpoint
+allows equality only if the other variable is zero. In the first
+step strict convexity excludes interior equality in different rows.
+In a common row both variables are positive, since $s\ge H_3$
+and $z\le b/10$ exclude the first row. The move then ends at a
+strict inequality. This proves the lemma.
+\end{proof}
+An ordinary segment within one class attains the bound. This
+completes the proof of Theorem~\ref{answer}.
+
+\section{An explicit range for failure of signed orders}\label{explicit}
+The following comparison is independent of the two preprint inputs.
+Its lower bound uses the construction above. The upper bound for
+signed orders uses the graph theorem of Ahlswede and Katona and
+a short finite calculation.
+
+\begin{theorem}\label{effective}
+For $b\ge10$ and $0\le s\le3b-3$ the formula for $S$ in
+Theorem~\ref{answer} holds. For every $b\ge8$ and every integer
+$q\ge0$ with $4q<b-7$, at $s=2b+1+q$ the construction in that
+theorem beats every signed order by at least $b-7-4q$ edges.
+\end{theorem}
+
+\begin{proof}
+First observe that a signed segment of size $h$ in $J(n,r)$
+has at least $nh(1-h/V)$ boundary edges, where $V=\binom nr$.
+This follows by induction on $n$, with trivial empty and full
+cases. Taking the complementary segment in the reversed order
+if necessary, we can assume the segment fits in its first branch.
+If that branch has size $W$ and each vertex there has $d$ neighbors
+outside it, $W/V=1-d/n$. After division by $h>0$, the inductive
+bound $(n-1)(1-h/W)+d$ dominates $n(1-h/V)$ by linearity, since
+at $h=W$ there is equality and $d\ge1$.
+
+On the middle slice a segment of size $m=N+s$ fits inside the
+first branch. If its second preference differs from its first,
+it fits inside a mixed face of size $W=bN/(b-1)$ and degree
+$(b-1)^2$. Indeed $N>4b^3$ for $b\ge8$, by induction from $b=8$
+using $N(b+1)/N(b)=2b(2b-1)/((b+1)(b-1))$ with $N(b)=\binom{2b-2}b$.
+The preceding boundary bound within this face gives
+\[
+ 2e\le m\left[b(b-2)-1+\frac{2(b-1)^2s}{bN}\right]<2e_0 .
+\]
+For the strict inequality use $m<2N$ and
+$s(b(b-2)+4b)<4b^3<N$.
+With equal first preferences the segment fills the two-prescription
+face and has a residual signed segment of size $s$ in
+$J(2b-2,b-1)$, making exactly $(b-1)s$ cross edges.
+
+It remains to show that this residual segment has at most $L_b(s)$
+edges. Ordinary lexicographic order realizes that number by fixing
+$b-3$ letters before taking pairs. Up to $s=b$ the clique bound
+suffices. For $b=8,9$ we need only $s=2b+1$, and for $10\le b\le12$
+we check all $1\le s\le3b-3$ by the signed recursion below.
+
+Suppose $b\ge13$ and $s>b$. Discard fixed first bits until
+a branch of the current slice has capacity at most $s$. This is
+possible since the slice still contains $s$ words. Write $a\le c$
+for the remaining counts of the two letters. Both are at most $b-1$,
+and
+\[
+ \binom{a+c-1}{a-1}\le s\le\binom{a+c}a .
+\]
+We have $a\ge2$ by size. At $a=2$ these words are edges of a graph
+on at most $b+1$ vertices, adding isolated vertices as necessary.
+By \cite[Theorem 3]{AK} the quasi-star gives the upper bound $L_b(s)$,
+since $s\le3b-3<(b+1)(b-2)/4$.
+
+For $a\ge3$ the capacity on the left is at least $a^2c^2/18$.
+At $a=3$ this follows from $\binom{c+2}2\ge c^2/2$. Increasing $a$
+at fixed $c$ multiplies the capacity by $(a+c)/a\ge2$ and the
+bound by $(1+1/a)^2<2$. Thus the degree $ac$ is at most
+$\sqrt{54(b-1)}$. On the other hand
+\[
+ 2L_b(s)/s\ge 2(b-1)/3 .
+\]
+For $s=b+k\le2b-1$ use $b^2+k^2\ge 2b(b+k)/3$ in \eqref{rows}.
+For $s\ge2b$ use $L_b(s)\ge b^2-1$. This suffices for $b\ge123$.
+
+For $13\le b\le122$, \href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/checks/signed_audit.py}{\texttt{signed\_audit.py}} loops over
+$3\le a\le c<b$ and $b<s\le3b-3$ subject to the two capacity
+inequalities. Of $169\,273$ choices, $168\,530$ satisfy
+$acs\le2L_b(s)$. For the remaining $743$ the signed recursion
+gives $S(a+c,a,s)\le L_b(s)$. This proves the residual bound.
+The construction and the calculation of $V-L_b(s)$ in Section 2
+now give the strict comparison.
+\end{proof}
+
+\section{The smallest finite failure}
+\begin{theorem}\label{small}
+For $2\le n\le13$ the table below lists all failures of
+$S(n,r,m)=M(n,r,m)$ up to complementing words and taking complements
+of families. Every row has a unique maximizer up to relabeling.
+\begin{center}
+\begin{tabular}{rrrrrrr}
+\toprule
+$n$ & $r$ & $m$ & $S$ & $M$ & Search nodes & Connected graphs\\
+\midrule
+12 & 4 & 227 & 2711 & 2712 & 320 & 36\\
+13 & 4 & 349 & 4861 & 4863 & 420 & 40\\
+13 & 5 & 227 & 2711 & 2712 & 639 & 48\\
+13 & 5 & 268 & 3367 & 3368 & 439 & 48\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the first row the maximizer is
+\[
+ \F_0=\binom{[10]}4\ \cup\
+         \left\{X\in\binom{[12]}4:\{1,2\}\subseteq X\right\}.
+\]
+The second row replaces $10,12$ by $11,13$. The third and fourth
+adjoin one new common letter to each member of $\F_0$ and of its
+complement in $\binom{[12]}4$, respectively.
+\end{theorem}
+
+This is a computer-assisted finite statement. We describe the lower
+example, the elementary recursion for $S$, the upper certificate,
+and the separate argument undoing compressions.
+
+\paragraph{The example.}
+The first part has $210$ words and $2520$ edges. Of the $17$ new
+words, sixteen have just one letter in $\{11,12\}$ and each sees
+seven old words. They form two cliques of size eight with a matching
+between them. The last word sees all sixteen and no old word. Thus
+\[
+ e(\F_0)=2520+16\cdot7+2C(8)+8+16=2712.
+\]
+At this rank a size of $227$ exceeds the size of the first one
+branch. The obstruction is stronger than merely having no constant
+coordinate. No coordinate has a full or empty section of either type.
+The one counts are $101$ twice, $86$ eight times and $9$ twice.
+
+\paragraph{Signed recursion.}
+Write $S_{r,b}(m)=S(r+b,r,m)$, $P(r,b)=rb\binom{r+b}r/2$,
+$u=\binom{r+b-1}{r-1}$, $v=\binom{r+b-1}r$. The one-first value is
+\[
+ A_{r,b}(m)=
+ \begin{cases}
+ S_{r-1,b}(m),&m\le u,\\
+ P(r-1,b)+r(m-u)+S_{r,b-1}(m-u),&m>u.
+ \end{cases}
+\]
+Indeed each residual vertex sees exactly $r$ vertices of the full
+one branch. The zero-first value is $A_{b,r}(m)$ by complementation
+of words. Take their maximum, starting at rank or corank zero
+with value zero. At the example, the one-first value is
+$1980+4\cdot62+475=2703$, and the zero-first value is $2711$.
+Thus the strict obstruction at this size can already be verified
+without an unrestricted upper calculation.
+
+\subsection{Integer upper bounds by moving coefficients}
+Shifting preserves size and does not decrease the edge count.
+On each transposition, move singleton orbits to the earlier word.
+A fixed word sees both members of an orbit or neither, and edges
+between two nontrivial orbits match equal orientations when present.
+Thus the change is nonnegative. Iteration terminates by the sum of
+positions. A shifted family is an ideal of the coordinatewise
+order on increasing tuples. Each internal edge is counted once
+from its $01$ end. Consequently the objective on an ideal is
+$\sum_X w_X z_X$, where $z_X$ is the indicator of membership and
+$w_X=\sum_{i=1}^r(X_i-i)$ for one-based positions.
+
+The search keeps forced and forbidden words, a free set $D$, and
+a quota $k$ for the selected words in $D$. Branching on a free word
+either selects its entire remaining lower set or rejects its entire
+remaining upper set. A lower set too large for the quota forces
+rejection and an upper set too large for the rejection quota forces
+selection. Contradictions close the branch. All terminal witnesses
+used to improve the bound are checked directly by exchanges.
+
+Here is the only numerical inequality used for pruning. For any
+positive integer $d$ and integer $c$, put $a_X=dw_X-c$ on $D$.
+On a cover $X>Y$ in $D$ transfer any nonnegative integer $t$ by
+subtracting it from $a_X$ and adding it to $a_Y$. As $z_X\le z_Y$,
+the new linear form dominates the old one. If $a'_X$ are the
+resulting coefficients then
+\begin{equation}\label{bound}
+ d\sum_{X\in D}w_X z_X\le ck+\sum_{X\in D}\max(a'_X,0).
+\end{equation}
+The integer search prunes whenever the right side cannot allow the
+next integer improvement after including the forced score. In the
+equality search it instead prunes only when the target itself is
+unattainable by this bound.
+
+The program \href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/checks/exact_slice.py}{\texttt{exact\_slice.py}} uses a maximum flow to propose
+transfers from positive to negative coefficients along downward
+covers. A candidate slope $c/d$ is found by starting at the mean
+weight of $D$ and refining on a cut or its complement according
+to the quota. These choices only affect efficiency. The program
+recomputes \eqref{bound} on the entire current free set in Python
+integers using nonnegative transfers on actual covers. No optimality
+claim about the flow or its reported objective is needed.
+
+\subsection{Undoing the compressions}
+The equality search visits $320$ nodes, returning just the shifted
+family $\F_0$. To see why this suffices, consider one reverse
+compression. The singleton orbits of the output are indexed by
+triples outside the two swapped positions. Connect triples sharing
+two letters. Adjacent triples with opposite orientations before
+compression would have gained an edge. Thus each connected component
+had a uniform orientation.
+
+Partition the positions into $\{1,2\}$, $\{3,\ldots,10\}$ and
+$\{11,12\}$. Within a class there are no singleton orbits.
+Between the first and second classes the triples consist of the other
+core letter and a pair meeting the last class. These form a connected
+graph on $15$ vertices. Between the second and last classes they are
+triples from the other nine inner letters avoiding containment of
+the full core. They are connected on $77$ vertices, since a core
+letter can be exchanged out. Between the first and last classes,
+all triples from the other nine inner letters are joined by eight
+additional triples containing the other core letter, the other
+outer letter and a middle letter. Each of the latter is adjacent
+to an inner triple, giving connectivity on $92$ vertices.
+All these graphs are also checked directly. Each reverse step
+therefore gives the same family or a transposed copy. Connectivity
+is invariant under relabeling. Induction proves the classification
+for the first row.
+
+For the other rows the same search retaining ties returns one
+shifted family in each case. The program checks the stated
+description directly, reversing the twelve old labels in the last
+row to shift the complement. It tests all pairs of coordinates,
+now joining the singleton indices of size $r-1$ when they differ
+by one exchange. The last column counts pairs with a nonempty
+index graph, all of which are connected. Hence the same reverse
+argument applies in every row.
+
+The four equality searches also have stored proofs in
+\href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/evidence/exceptional_trees.json.gz}{\texttt{exceptional\_trees.json.gz}}. Each stream lists a vertex
+for a binary split or the integers $d,c$ and transfers for a
+strict upper bound. Forced steps and leaves are recovered from the
+quota. The separate verifier \href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/checks/check_trees.py}{\texttt{check\_trees.py}} builds the
+order by all tuple comparisons, follows both branches of every
+split, checks all $552$ strict bounds and consumes each stream
+exactly. It also recomputes the signed values, counts edges by
+direct adjacency and checks the singleton graphs. It uses only
+the Python standard library.
+
+The absence of smaller failures has a separate replay. The script
+\href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/checks/small_trees.py}{\texttt{small\_trees.py}} reads \href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/evidence/through_11.jsonl.gz}{\texttt{through\_11.jsonl.gz}} and
+computes the signed value itself. It excludes any improvement in
+all $1100$ nontrivial instances through dimension eleven after
+the two complement symmetries, checking $15\,193$ bounds in
+$53\,649$ nodes. The exclusion of further failures in dimensions
+twelve and thirteen uses the full table search below.
+
+\subsection{Reproducing the finite conclusions}
+The driver \texttt{exact\_suite.py solve} recomputes the upper
+bounds and optimizing witnesses. The option \texttt{verify} checks
+the stored witnesses and table without repeating the upper search.
+Use $r\le n/2$ by complementing words, and for $M$ use
+\[
+ M(n,r,V-m)=M(n,r,m)+(V-2m)r(n-r)/2,\qquad V=\binom nr ,
+\]
+by regularity. The table for $2\le n\le13$ and $1\le r\le n/2$,
+including empty and full families, has $8857$ entries. In
+\href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/checks/between_audit.py}{\texttt{between\_audit.py}}
+a second recursion agrees on all $1213$ entries through dimension
+ten. It takes the first remaining tuple and either includes it
+or excludes its entire upper set, without using flows.
+
+The script \href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/checks/signed_audit.py}{\texttt{signed\_audit.py}} compares the table to the
+signed recursion and reruns the four equality searches. It finds
+eight discrepancies, the four rows and their family complements.
+This proves the finite statement subject to the supplied computation.
+Separately, using direct integer graph row counts for $8\le b\le100$
+and six larger values through $1601$, it checks $9\,642\,118$ splits
+with $z=0$, $5\,329\,278$ splits with $z=1$ above $2b$, and
+$8\,415$ comparisons for $z\ge2$ in that range. The scalar checks
+do not assert the nesting input at small ranks.
+
+The script \href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/checks/later_rows.py}{\texttt{later\_rows.py}} evaluates the bound of
+Lemma~\ref{later} and its equality condition directly for $b=100$,
+$150$ and $200$. It uses all $x\ge y$ and $0\le z\le b/10$ with
+$H_3\le x+y+z\le H_K$, giving $13\,529\,106$ tests. At six larger
+values through $8001$ it makes $93\,604\,667$ endpoint comparisons,
+including repeated endpoints. The proof of the lemma is algebraic.
+
+\paragraph{Formal checks.}
+The accompanying \href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/lean/SignedSlice.lean}{\texttt{SignedSlice.lean}} checks $25$ declarations
+under Lean 4.34.1. These include the polynomial identities in the
+three cases for $z$, the matched-pair exception, the coefficient
+transfer inequality, the row identities and endpoint calculations
+of Lemma~\ref{later}, and direct evaluation of the signed recursion
+at $(12,4,227)$. The recursion is evaluated with fuel $12$ since
+each step shortens the alphabet by one. The unrestricted upper
+search and the proof relating the scalar identities to the graph
+remain separate from the formal checks.
+
+\paragraph{Scope.}
+The results are subject to independent review of the proofs, the cited
+preprints and the accompanying programs. No priority claim is made. Beyond the quadratic range the proof would
+need sharper information on the optimal residual families.
+
+\section*{Sources and verification}
+The \href{https://github.com/Kohze/kleitman-west-signed-orders/releases/tag/v1.0.0}{GitHub release} includes the \href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/When-Every-Signed-Lexicographic-Order-Loses-on-the-Middle-Slice.tex}{\LaTeX{} source},
+\href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/README.md}{reproduction instructions}, numerical evidence and a
+\href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/checks/replay.py}{Lean replay script}. The
+\href{https://github.com/Kohze/kleitman-west-signed-orders/blob/v1.0.0/evidence/lean.txt}{kernel log} records the checks of selected
+declarations. The main theorems rely on the written proofs.
+
+\section*{Generative AI disclosure}
+OpenAI Codex contributed substantially to the mathematical development, checking, literature search, writing, formalization and numerical tests. This preprint awaits independent mathematical and author review.
+
+\begin{thebibliography}{9}
+\bibitem{AK} R. Ahlswede and G. O. H. Katona,
+\href{https://real.mtak.hu/21103/1/paper_37.pdf}{\emph{Graphs with
+maximal number of adjacent pairs of edges}}, Acta Math. Acad.
+Sci. Hungar. \textbf{32} (1978), 97--120.
+\bibitem{AC} R. Ahlswede and N. Cai,
+\href{https://www.math.uni-bielefeld.de/ahlswede/homepage/public/144.pdf}{\emph{A counterexample to Kleitman's conjecture concerning an edge-isoperimetric problem}}.
+\bibitem{quad} R. Gounder and S. Schmidt, \emph{The Kleitman--West
+problem in a uniform quadratic range},
+\href{https://github.com/Kohze/kleitman-west-uniform-quadratic-range/releases/tag/v1.0.0}{preprint v1.0.0}.
+\bibitem{stab} R. Gounder and S. Schmidt, \emph{Stability and sharp
+deficits for the Kleitman--West problem},
+\href{https://github.com/Kohze/kleitman-west-stability/releases/tag/v1.0.0}{preprint v1.0.0}.
+\end{thebibliography}
+\end{document}

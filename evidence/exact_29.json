@@ -1,0 +1,171 @@
+{
+  "r": 2,
+  "b": 9,
+  "rows": [
+    {
+      "m": 1,
+      "edges": 0,
+      "mask": "0x1",
+      "nodes": 2
+    },
+    {
+      "m": 2,
+      "edges": 1,
+      "mask": "0x3",
+      "nodes": 2
+    },
+    {
+      "m": 3,
+      "edges": 3,
+      "mask": "0x7",
+      "nodes": 2
+    },
+    {
+      "m": 4,
+      "edges": 6,
+      "mask": "0xf",
+      "nodes": 2
+    },
+    {
+      "m": 5,
+      "edges": 10,
+      "mask": "0x1f",
+      "nodes": 2
+    },
+    {
+      "m": 6,
+      "edges": 15,
+      "mask": "0x3f",
+      "nodes": 2
+    },
+    {
+      "m": 7,
+      "edges": 21,
+      "mask": "0x7f",
+      "nodes": 2
+    },
+    {
+      "m": 8,
+      "edges": 28,
+      "mask": "0xff",
+      "nodes": 2
+    },
+    {
+      "m": 9,
+      "edges": 36,
+      "mask": "0x1ff",
+      "nodes": 2
+    },
+    {
+      "m": 10,
+      "edges": 45,
+      "mask": "0x3ff",
+      "nodes": 2
+    },
+    {
+      "m": 11,
+      "edges": 47,
+      "mask": "0x7ff",
+      "nodes": 2
+    },
+    {
+      "m": 12,
+      "edges": 50,
+      "mask": "0xfff",
+      "nodes": 2
+    },
+    {
+      "m": 13,
+      "edges": 54,
+      "mask": "0x1fff",
+      "nodes": 6
+    },
+    {
+      "m": 14,
+      "edges": 59,
+      "mask": "0x3fff",
+      "nodes": 5
+    },
+    {
+      "m": 15,
+      "edges": 65,
+      "mask": "0x7fff",
+      "nodes": 6
+    },
+    {
+      "m": 16,
+      "edges": 72,
+      "mask": "0xffff",
+      "nodes": 6
+    },
+    {
+      "m": 17,
+      "edges": 80,
+      "mask": "0x1ffff",
+      "nodes": 10
+    },
+    {
+      "m": 18,
+      "edges": 89,
+      "mask": "0x3ffff",
+      "nodes": 2
+    },
+    {
+      "m": 19,
+      "edges": 99,
+      "mask": "0x7ffff",
+      "nodes": 2
+    },
+    {
+      "m": 20,
+      "edges": 103,
+      "mask": "0xfffff",
+      "nodes": 2
+    },
+    {
+      "m": 21,
+      "edges": 108,
+      "mask": "0x1fffff",
+      "nodes": 2
+    },
+    {
+      "m": 22,
+      "edges": 114,
+      "mask": "0x3fffff",
+      "nodes": 9
+    },
+    {
+      "m": 23,
+      "edges": 121,
+      "mask": "0x7fffff",
+      "nodes": 10
+    },
+    {
+      "m": 24,
+      "edges": 129,
+      "mask": "0xffffff",
+      "nodes": 10
+    },
+    {
+      "m": 25,
+      "edges": 138,
+      "mask": "0x1ffffff",
+      "nodes": 9
+    },
+    {
+      "m": 26,
+      "edges": 148,
+      "mask": "0x3ffffff",
+      "nodes": 2
+    },
+    {
+      "m": 27,
+      "edges": 159,
+      "mask": "0x7ffffff",
+      "nodes": 2
+    }
+  ],
+  "nodes": 107,
+  "certificates": 120,
+  "transfers": 675
+}

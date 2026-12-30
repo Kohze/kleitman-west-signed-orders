@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "b": 100,
+      "K": 4,
+      "dense": true,
+      "tests": 184338
+    },
+    {
+      "b": 150,
+      "K": 6,
+      "dense": true,
+      "tests": 2317920
+    },
+    {
+      "b": 200,
+      "K": 8,
+      "dense": true,
+      "tests": 11026848
+    },
+    {
+      "b": 300,
+      "K": 12,
+      "dense": false,
+      "tests": 4569
+    },
+    {
+      "b": 601,
+      "K": 24,
+      "dense": false,
+      "tests": 36075
+    },
+    {
+      "b": 1000,
+      "K": 40,
+      "dense": false,
+      "tests": 164771
+    },
+    {
+      "b": 2000,
+      "K": 80,
+      "dense": false,
+      "tests": 1300751
+    },
+    {
+      "b": 4000,
+      "K": 160,
+      "dense": false,
+      "tests": 10284819
+    },
+    {
+      "b": 8001,
+      "K": 320,
+      "dense": false,
+      "tests": 81813682
+    }
+  ],
+  "dense": 13529106,
+  "corners": 93604667
+}

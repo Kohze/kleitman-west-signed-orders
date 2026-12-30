@@ -1,0 +1,117 @@
+{
+  "r": 2,
+  "b": 7,
+  "rows": [
+    {
+      "m": 1,
+      "edges": 0,
+      "mask": "0x1",
+      "nodes": 2
+    },
+    {
+      "m": 2,
+      "edges": 1,
+      "mask": "0x3",
+      "nodes": 2
+    },
+    {
+      "m": 3,
+      "edges": 3,
+      "mask": "0x7",
+      "nodes": 2
+    },
+    {
+      "m": 4,
+      "edges": 6,
+      "mask": "0xf",
+      "nodes": 2
+    },
+    {
+      "m": 5,
+      "edges": 10,
+      "mask": "0x1f",
+      "nodes": 2
+    },
+    {
+      "m": 6,
+      "edges": 15,
+      "mask": "0x3f",
+      "nodes": 2
+    },
+    {
+      "m": 7,
+      "edges": 21,
+      "mask": "0x7f",
+      "nodes": 2
+    },
+    {
+      "m": 8,
+      "edges": 28,
+      "mask": "0xff",
+      "nodes": 2
+    },
+    {
+      "m": 9,
+      "edges": 30,
+      "mask": "0x1ff",
+      "nodes": 2
+    },
+    {
+      "m": 10,
+      "edges": 33,
+      "mask": "0x3ff",
+      "nodes": 2
+    },
+    {
+      "m": 11,
+      "edges": 37,
+      "mask": "0x7ff",
+      "nodes": 10
+    },
+    {
+      "m": 12,
+      "edges": 42,
+      "mask": "0xfff",
+      "nodes": 2
+    },
+    {
+      "m": 13,
+      "edges": 48,
+      "mask": "0x1fff",
+      "nodes": 10
+    },
+    {
+      "m": 14,
+      "edges": 55,
+      "mask": "0x3fff",
+      "nodes": 2
+    },
+    {
+      "m": 15,
+      "edges": 63,
+      "mask": "0x7fff",
+      "nodes": 2
+    },
+    {
+      "m": 16,
+      "edges": 67,
+      "mask": "0xffff",
+      "nodes": 2
+    },
+    {
+      "m": 17,
+      "edges": 72,
+      "mask": "0x1ffff",
+      "nodes": 2
+    },
+    {
+      "m": 18,
+      "edges": 78,
+      "mask": "0x3ffff",
+      "nodes": 12
+    }
+  ],
+  "nodes": 62,
+  "certificates": 55,
+  "transfers": 151
+}

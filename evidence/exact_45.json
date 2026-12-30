@@ -1,0 +1,387 @@
+{
+  "r": 4,
+  "b": 5,
+  "rows": [
+    {
+      "m": 1,
+      "edges": 0,
+      "mask": "0x1",
+      "nodes": 2
+    },
+    {
+      "m": 2,
+      "edges": 1,
+      "mask": "0x3",
+      "nodes": 2
+    },
+    {
+      "m": 3,
+      "edges": 3,
+      "mask": "0x7",
+      "nodes": 2
+    },
+    {
+      "m": 4,
+      "edges": 6,
+      "mask": "0xf",
+      "nodes": 2
+    },
+    {
+      "m": 5,
+      "edges": 10,
+      "mask": "0x1f",
+      "nodes": 2
+    },
+    {
+      "m": 6,
+      "edges": 15,
+      "mask": "0x3f",
+      "nodes": 2
+    },
+    {
+      "m": 7,
+      "edges": 17,
+      "mask": "0x7f",
+      "nodes": 2
+    },
+    {
+      "m": 8,
+      "edges": 20,
+      "mask": "0xff",
+      "nodes": 2
+    },
+    {
+      "m": 9,
+      "edges": 24,
+      "mask": "0x1ff",
+      "nodes": 9
+    },
+    {
+      "m": 10,
+      "edges": 30,
+      "mask": "0x99cf",
+      "nodes": 2
+    },
+    {
+      "m": 11,
+      "edges": 35,
+      "mask": "0x7ff",
+      "nodes": 6
+    },
+    {
+      "m": 12,
+      "edges": 39,
+      "mask": "0xfff",
+      "nodes": 19
+    },
+    {
+      "m": 13,
+      "edges": 45,
+      "mask": "0x23000010046008c7",
+      "nodes": 6
+    },
+    {
+      "m": 14,
+      "edges": 52,
+      "mask": "0x8023000010046008c7",
+      "nodes": 6
+    },
+    {
+      "m": 15,
+      "edges": 60,
+      "mask": "0x800008023000010046008c7",
+      "nodes": 6
+    },
+    {
+      "m": 16,
+      "edges": 65,
+      "mask": "0x5bbff",
+      "nodes": 25
+    },
+    {
+      "m": 17,
+      "edges": 71,
+      "mask": "0x5bfff",
+      "nodes": 22
+    },
+    {
+      "m": 18,
+      "edges": 78,
+      "mask": "0x3ffff",
+      "nodes": 14
+    },
+    {
+      "m": 19,
+      "edges": 86,
+      "mask": "0x7ffff",
+      "nodes": 6
+    },
+    {
+      "m": 20,
+      "edges": 95,
+      "mask": "0xfffff",
+      "nodes": 2
+    },
+    {
+      "m": 21,
+      "edges": 105,
+      "mask": "0x1fffff",
+      "nodes": 2
+    },
+    {
+      "m": 22,
+      "edges": 108,
+      "mask": "0x3fffff",
+      "nodes": 2
+    },
+    {
+      "m": 23,
+      "edges": 112,
+      "mask": "0x7fffff",
+      "nodes": 21
+    },
+    {
+      "m": 24,
+      "edges": 117,
+      "mask": "0xffffff",
+      "nodes": 13
+    },
+    {
+      "m": 25,
+      "edges": 123,
+      "mask": "0x1ffffff",
+      "nodes": 20
+    },
+    {
+      "m": 26,
+      "edges": 130,
+      "mask": "0x3ffffff",
+      "nodes": 13
+    },
+    {
+      "m": 27,
+      "edges": 135,
+      "mask": "0x7ffffff",
+      "nodes": 19
+    },
+    {
+      "m": 28,
+      "edges": 141,
+      "mask": "0xfffffff",
+      "nodes": 46
+    },
+    {
+      "m": 29,
+      "edges": 150,
+      "mask": "0x4132dde5bbdf",
+      "nodes": 42
+    },
+    {
+      "m": 30,
+      "edges": 160,
+      "mask": "0xc370dde1bbdf",
+      "nodes": 36
+    },
+    {
+      "m": 31,
+      "edges": 168,
+      "mask": "0x98000982670001304ce099cf",
+      "nodes": 36
+    },
+    {
+      "m": 32,
+      "edges": 177,
+      "mask": "0x98000982670041304ce099cf",
+      "nodes": 36
+    },
+    {
+      "m": 33,
+      "edges": 187,
+      "mask": "0x98020982670041304ce099cf",
+      "nodes": 5
+    },
+    {
+      "m": 34,
+      "edges": 198,
+      "mask": "0x2098020982670041304ce099cf",
+      "nodes": 5
+    },
+    {
+      "m": 35,
+      "edges": 210,
+      "mask": "0x802098020982670041304ce099cf",
+      "nodes": 5
+    },
+    {
+      "m": 36,
+      "edges": 215,
+      "mask": "0x12cb72dde5bbff",
+      "nodes": 32
+    },
+    {
+      "m": 37,
+      "edges": 221,
+      "mask": "0x12cb72dde5bfff",
+      "nodes": 39
+    },
+    {
+      "m": 38,
+      "edges": 228,
+      "mask": "0x12cb72dde5ffff",
+      "nodes": 43
+    },
+    {
+      "m": 39,
+      "edges": 236,
+      "mask": "0x12cb72dde7ffff",
+      "nodes": 49
+    },
+    {
+      "m": 40,
+      "edges": 245,
+      "mask": "0x12cb72ddefffff",
+      "nodes": 60
+    },
+    {
+      "m": 41,
+      "edges": 255,
+      "mask": "0x12cb72ddffffff",
+      "nodes": 73
+    },
+    {
+      "m": 42,
+      "edges": 262,
+      "mask": "0x12cb72dfffffff",
+      "nodes": 66
+    },
+    {
+      "m": 43,
+      "edges": 270,
+      "mask": "0x12cb72ffffffff",
+      "nodes": 72
+    },
+    {
+      "m": 44,
+      "edges": 279,
+      "mask": "0x12cb77ffefffff",
+      "nodes": 38
+    },
+    {
+      "m": 45,
+      "edges": 290,
+      "mask": "0x13cff3ffe7ffff",
+      "nodes": 52
+    },
+    {
+      "m": 46,
+      "edges": 300,
+      "mask": "0x3fffffffffff",
+      "nodes": 20
+    },
+    {
+      "m": 47,
+      "edges": 309,
+      "mask": "0x7fffffffffff",
+      "nodes": 25
+    },
+    {
+      "m": 48,
+      "edges": 320,
+      "mask": "0x7dff7ffefffff",
+      "nodes": 32
+    },
+    {
+      "m": 49,
+      "edges": 332,
+      "mask": "0x17dff7ffefffff",
+      "nodes": 35
+    },
+    {
+      "m": 50,
+      "edges": 345,
+      "mask": "0x37dff7ffefffff",
+      "nodes": 43
+    },
+    {
+      "m": 51,
+      "edges": 355,
+      "mask": "0x37dff7ffffffff",
+      "nodes": 39
+    },
+    {
+      "m": 52,
+      "edges": 366,
+      "mask": "0xfffffffffffff",
+      "nodes": 22
+    },
+    {
+      "m": 53,
+      "edges": 378,
+      "mask": "0x1fffffffffffff",
+      "nodes": 22
+    },
+    {
+      "m": 54,
+      "edges": 391,
+      "mask": "0x3fffffffffffff",
+      "nodes": 2
+    },
+    {
+      "m": 55,
+      "edges": 405,
+      "mask": "0x7fffffffffffff",
+      "nodes": 2
+    },
+    {
+      "m": 56,
+      "edges": 420,
+      "mask": "0xffffffffffffff",
+      "nodes": 2
+    },
+    {
+      "m": 57,
+      "edges": 424,
+      "mask": "0x1ffffffffffffff",
+      "nodes": 2
+    },
+    {
+      "m": 58,
+      "edges": 429,
+      "mask": "0x3ffffffffffffff",
+      "nodes": 2
+    },
+    {
+      "m": 59,
+      "edges": 435,
+      "mask": "0x7ffffffffffffff",
+      "nodes": 33
+    },
+    {
+      "m": 60,
+      "edges": 442,
+      "mask": "0xfffffffffffffff",
+      "nodes": 29
+    },
+    {
+      "m": 61,
+      "edges": 450,
+      "mask": "0x1fffffffffffffff",
+      "nodes": 22
+    },
+    {
+      "m": 62,
+      "edges": 456,
+      "mask": "0x3fffffffffffffff",
+      "nodes": 34
+    },
+    {
+      "m": 63,
+      "edges": 463,
+      "mask": "0x7fffffffffffffff",
+      "nodes": 52
+    }
+  ],
+  "nodes": 1382,
+  "certificates": 1776,
+  "transfers": 24408
+}
